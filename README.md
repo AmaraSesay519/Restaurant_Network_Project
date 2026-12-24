@@ -3,7 +3,8 @@
 A multi-router restaurant network designed and simulated in **Cisco Packet Tracer**. The project connects multiple LANs through Cisco routers and provides central network services, including DHCP, DNS, HTTP/HTTPS, email, and FTP.
 
 **Project owner:** Amara Sesay  
-**Project owner:** amarasesay288@gmail.com  
+**Project owner Email:** amarasesay288@gmail.com  
+**Project owner phone:** +232 76-163-627  /  32 219-512
 **Project type:** Networking design, configuration, and simulation  
 **Simulation platform:** Cisco Packet Tracer
 
@@ -14,7 +15,7 @@ A multi-router restaurant network designed and simulated in **Cisco Packet Trace
 The restaurant network is designed to connect staff workstations and network services across several departments or work areas. The topology uses:
 
 - Six routers (R1–R6)
-- Two documented access switches (S1 and S2)
+- Seven documented access switches (S1 and S2)
 - Multiple Ethernet LANs
 - Serial router-to-router links
 - A DHCP server
@@ -37,7 +38,7 @@ The network uses IPv4 addressing. Client devices in remote LANs are configured t
 
 ## 3. Network topology
 
-The supplied topology screenshot shows a multi-router network with several LAN segments and serial WAN connections. The configuration document identifies six routers, R1 through R6.
+The topology screenshot shows a multi-router network with several LAN segments and serial WAN connections. The configuration document identifies six routers, R1 through R6.
 
 ### Main network devices
 
@@ -55,7 +56,7 @@ The supplied topology screenshot shows a multi-router network with several LAN s
 | HTTP server | Restaurant website |
 | DNS / Email / FTP server | Shared application-services server |
 
-The topology screenshot also contains other LAN labels. The available router and DHCP documentation explicitly provides configurations for LAN1–LAN6. No verified configuration for LAN7 or LAN8 is included in the supplied router/server configuration document.
+The topology screenshot also contains other LAN labels. The available router and DHCP documentation explicitly provides configurations for LAN1–LAN6.the remaining will be complete later. 
 
 ## 4. IPv4 addressing plan
 
